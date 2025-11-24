@@ -1,0 +1,14 @@
+numpy
+pandas
+opencv-python
+tifffile
+tqdm
+torch
+torchvision
+scikit-learn
+scikit-image
+lpips
+scipy
+albumentations
+matplotlib
+seaborn
