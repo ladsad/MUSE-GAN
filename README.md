@@ -30,6 +30,24 @@ We utilize the **WorldStrat** dataset, which provides:
 - **Structure**: N-to-1 pairing, where 8 LR temporal revisits are paired with 1 HR ground truth.
 - **Diversity**: Stratified sampling across settlement density, land-use classes (forests, agriculture), and underrepresented humanitarian sites.
 
+## Project Structure
+
+```
+MUSE-GAN/
+├── Notebook/               # Jupyter notebooks for experimentation
+├── Reports/                # Project reports and documentation
+├── src/                    # Source code directory
+│   ├── dataset.py          # Dataset loading and pipeline management
+│   ├── evaluate.py         # Evaluation metrics and scripts
+│   ├── losses.py           # Custom loss functions (Adversarial, Content, Spectral)
+│   ├── models.py           # Model architectures (Generator, Discriminator)
+│   ├── train.py            # Main training script
+│   ├── utils.py            # Utility functions
+│   └── visualize.py        # Visualization tools
+├── README.md               # Project documentation
+└── requirements.txt        # Python dependencies
+```
+
 ## Architecture
 
 ### 1. Input Formulation (27-Channel Tensor)
